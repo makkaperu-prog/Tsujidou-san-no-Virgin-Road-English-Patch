@@ -24,6 +24,12 @@ An unofficial English translation patch for **Tsujidou-san no Virgin Road (è¾»å 
 
 No additional software is required.
 
+## Translation
+
+Translated using AI-assisted tools, including ChatGPT GPT-6.2, with extensive Japanese-source review, editing, voice pronunciation checks and Windows compatibility testing.
+
+Japanese honorifics and character-specific forms of address have been retained wherever appropriate.
+
 ## Known issues
 
 Please refer to the release notes for known issues and troubleshooting instructions.
