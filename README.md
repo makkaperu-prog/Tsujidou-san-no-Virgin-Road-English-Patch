@@ -38,4 +38,6 @@ Screenshots and descriptions of the problem are greatly appreciated.
 
 This is an unofficial fan translation and requires an original copy of the game. Tested on Japanese game version 1.14 on Windows.
 
-All
+All original game rights belong to their respective owners.
+
+Enjoy the game!
